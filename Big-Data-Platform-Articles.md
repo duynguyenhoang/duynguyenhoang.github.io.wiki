@@ -14,6 +14,7 @@ An collection of useful articles
 # Data Platform Architecture
 
 * April 29, 2019: [Lyft’s Data Platform with Li Gao](https://softwareengineeringdaily.com/2019/04/29/lyfts-data-platform-with-li-gao/) #kafka
+* Feb 8, 2019: [Doing data on AWS - overview](https://www.waitingforcode.com/data-aws/doing-data-aws-overview/read)
 
 # ETL
 
@@ -22,4 +23,4 @@ An collection of useful articles
 # Streaming
 
 * Apr 28, 2019: [Understanding Kafka with Factorio](https://hackernoon.com/understanding-kafka-with-factorio-74e8fc9bf181)
-* April 13, 2019: [Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
+* Apr 13, 2019: [Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
