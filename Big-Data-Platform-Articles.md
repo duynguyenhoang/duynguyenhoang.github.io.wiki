@@ -4,6 +4,7 @@ An collection of useful articles
 
 * [Workflow](#workflow)
 * [Data Platform Architecture](#data-platform-architecture)
+* [ETL](etl)
 * [Streaming](#streaming)
 
 # Workflow
@@ -13,6 +14,10 @@ An collection of useful articles
 # Data Platform Architecture
 
 * April 29, 2019: [Lyft’s Data Platform with Li Gao](https://softwareengineeringdaily.com/2019/04/29/lyfts-data-platform-with-li-gao/) #kafka
+
+# ETL
+
+* Feb 4, 2019: [Lessons Learnt While Building an ETL Pipeline for MongoDB & Amazon Redshift Using Apache Airflow](https://medium.com/velotio-perspectives/lessons-learnt-while-building-an-etl-pipeline-for-mongodb-amazon-redshift-using-apache-airflow-543bb0b75017)
 
 # Streaming
 
