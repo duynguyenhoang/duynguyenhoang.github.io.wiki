@@ -24,3 +24,5 @@ An collection of useful articles
 
 * Apr 28, 2019: [Understanding Kafka with Factorio](https://hackernoon.com/understanding-kafka-with-factorio-74e8fc9bf181)
 * Apr 13, 2019: [Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
+* Feb 3, 2019: [Apache Kafka leaves the Zoo](https://medium.com/@lukasz.antoniak/apache-kafka-leaves-the-zoo-bef529ba82b7)
+* Kafka implemented in Golang with built-in coordination [https://github.com/travisjeffery/jocko](https://github.com/travisjeffery/jocko)
