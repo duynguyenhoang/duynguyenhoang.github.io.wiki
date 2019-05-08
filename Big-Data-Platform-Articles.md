@@ -15,4 +15,6 @@ An collection of useful articles
 * April 29, 2019: [Lyft’s Data Platform with Li Gao](https://softwareengineeringdaily.com/2019/04/29/lyfts-data-platform-with-li-gao/) #kafka
 
 # Streaming
-* April 13, 2019:[Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html) #kafka
+
+* Apr 28, 2019: [Understanding Kafka with Factorio](https://hackernoon.com/understanding-kafka-with-factorio-74e8fc9bf181)
+* April 13, 2019:[Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
