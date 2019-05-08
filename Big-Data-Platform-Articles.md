@@ -17,4 +17,4 @@ An collection of useful articles
 # Streaming
 
 * Apr 28, 2019: [Understanding Kafka with Factorio](https://hackernoon.com/understanding-kafka-with-factorio-74e8fc9bf181)
-* April 13, 2019:[Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
+* April 13, 2019: [Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
