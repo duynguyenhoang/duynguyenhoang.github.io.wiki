@@ -19,6 +19,7 @@ An collection of useful articles
 # ETL
 
 * Feb 4, 2019: [Lessons Learnt While Building an ETL Pipeline for MongoDB & Amazon Redshift Using Apache Airflow](https://medium.com/velotio-perspectives/lessons-learnt-while-building-an-etl-pipeline-for-mongodb-amazon-redshift-using-apache-airflow-543bb0b75017)
+* Jan 17, 2019: [14 Examples of Data Pipelines Built with Amazon Redshift](https://www.intermix.io/blog/14-data-pipelines-amazon-redshift/)
 
 # Streaming
 
