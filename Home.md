@@ -1,6 +1,8 @@
 Welcome to the duynguyenhoang.github.io wiki!
 
-This is my personal wiki page to track all knowledge
+This is my wiki page to track all knowledge, not only for myself but also for all people who are interested in.
+
+Feel free to create issue if you have found any interesting thing want to add or incorrect content.
 
 # TOC
 
