@@ -6,6 +6,7 @@ An collection of useful articles
 * [Data Platform Architecture](#data-platform-architecture)
 * [ETL](etl)
 * [Streaming](#streaming)
+* [External links](#external-links)
 
 # Workflow
 
@@ -27,3 +28,6 @@ An collection of useful articles
 * Apr 13, 2019: [Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
 * Feb 3, 2019: [Apache Kafka leaves the Zoo](https://medium.com/@lukasz.antoniak/apache-kafka-leaves-the-zoo-bef529ba82b7)
 * Kafka implemented in Golang with built-in coordination [https://github.com/travisjeffery/jocko](https://github.com/travisjeffery/jocko)
+
+# External links
+* [https://github.com/onurakpolat/awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata)
