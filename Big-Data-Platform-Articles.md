@@ -35,4 +35,4 @@ An collection of useful articles
 
 # Time Series
 * Anomaly Detection Time Series: https://blog.statsbot.co/time-series-anomaly-detection-algorithms-1cef5519aef2
-* https://towardsdatascience.com/time-series-of-price-anomaly-detection-13586cd5ff46
+* Time Series of Price Anomaly Detection https://towardsdatascience.com/time-series-of-price-anomaly-detection-13586cd5ff46
