@@ -32,3 +32,6 @@ An collection of useful articles
 
 # External links
 * [https://github.com/onurakpolat/awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata)
+
+# Time Series
+* Anomaly Detection Time Series: https://blog.statsbot.co/time-series-anomaly-detection-algorithms-1cef5519aef2
