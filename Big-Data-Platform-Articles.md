@@ -17,6 +17,7 @@ An collection of useful articles
 * April 29, 2019: [Lyft’s Data Platform with Li Gao](https://softwareengineeringdaily.com/2019/04/29/lyfts-data-platform-with-li-gao/) #kafka
 * Feb 8, 2019: [Doing data on AWS - overview](https://www.waitingforcode.com/data-aws/doing-data-aws-overview/read)
 
+* Dec, 2018: [Big Data Analytics Options on AWS - pdf](https://d1.awsstatic.com/whitepapers/Big_Data_Analytics_Options_on_AWS.pdf)
 # ETL
 
 * Feb 4, 2019: [Lessons Learnt While Building an ETL Pipeline for MongoDB & Amazon Redshift Using Apache Airflow](https://medium.com/velotio-perspectives/lessons-learnt-while-building-an-etl-pipeline-for-mongodb-amazon-redshift-using-apache-airflow-543bb0b75017)
