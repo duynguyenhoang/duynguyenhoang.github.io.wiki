@@ -18,6 +18,7 @@ An collection of useful articles
 * Feb 8, 2019: [Doing data on AWS - overview](https://www.waitingforcode.com/data-aws/doing-data-aws-overview/read)
 
 * Dec, 2018: [Big Data Analytics Options on AWS - pdf](https://d1.awsstatic.com/whitepapers/Big_Data_Analytics_Options_on_AWS.pdf)
+
 # ETL
 
 * Feb 4, 2019: [Lessons Learnt While Building an ETL Pipeline for MongoDB & Amazon Redshift Using Apache Airflow](https://medium.com/velotio-perspectives/lessons-learnt-while-building-an-etl-pipeline-for-mongodb-amazon-redshift-using-apache-airflow-543bb0b75017)
@@ -30,6 +31,7 @@ An collection of useful articles
 * Apr 13, 2019: [Kafka transactions - the tricky bits](https://tgrez.github.io/posts/2019-04-13-kafka-transactions.html)
 * Feb 3, 2019: [Apache Kafka leaves the Zoo](https://medium.com/@lukasz.antoniak/apache-kafka-leaves-the-zoo-bef529ba82b7)
 * Kafka implemented in Golang with built-in coordination [https://github.com/travisjeffery/jocko](https://github.com/travisjeffery/jocko)
+* Dec 1, 2017 [Comparing Pulsar and Kafka: unified queuing and streaming](https://streaml.io/blog/pulsar-streaming-queuing)
 
 # External links
 * [https://github.com/onurakpolat/awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata)
