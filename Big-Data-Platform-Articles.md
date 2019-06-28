@@ -32,6 +32,8 @@ An collection of useful articles
 * Feb 3, 2019: [Apache Kafka leaves the Zoo](https://medium.com/@lukasz.antoniak/apache-kafka-leaves-the-zoo-bef529ba82b7)
 * Kafka implemented in Golang with built-in coordination [https://github.com/travisjeffery/jocko](https://github.com/travisjeffery/jocko)
 * Dec 1, 2017 [Comparing Pulsar and Kafka: unified queuing and streaming](https://streaml.io/blog/pulsar-streaming-queuing)
+* Apr 29, 2017 [Video - Introduction to Apache Kafka by James Ward
+](https://www.youtube.com/watch?v=UEg40Te8pnE)
 
 # External links
 * [https://github.com/onurakpolat/awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata)
