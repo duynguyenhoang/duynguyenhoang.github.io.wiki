@@ -15,3 +15,12 @@
 
 * Seata is an easy-to-use, high-performance, open source distributed transaction solution [https://github.com/seata/seata](https://github.com/seata/seata)
 * Alibaba MySQL binlog incremental subscription & consumer components https://github.com/alibaba/canal
+
+# Logging
+
+* Nanolog is an extremely performant nanosecond scale logging system for C++ that exposes a simple printf-like API https://github.com/PlatformLab/NanoLog
+* A High-Performance, Logs, Metrics, & Events Router - Written in Rust https://vector.dev - Rust
+
+# Search Database
+
+* Fast, lightweight & schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM - Written in Rust https://github.com/valeriansaliou/sonic
