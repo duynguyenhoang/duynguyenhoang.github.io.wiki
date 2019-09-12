@@ -15,6 +15,7 @@
 
 * Seata is an easy-to-use, high-performance, open source distributed transaction solution [https://github.com/seata/seata](https://github.com/seata/seata)
 * Alibaba MySQL binlog incremental subscription & consumer components https://github.com/alibaba/canal
+* Jaeger - a Distributed Tracing System https://github.com/jaegertracing/jaeger
 
 # Logging
 
